@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-02T22:05:40.301Z",
+  "updatedAt": "2026-12-02T22:05:55.560Z",
   "updatedBy": "Влад",
   "state": {
     "version": 1,
@@ -8,7 +8,10 @@
     "shoppingVersion": 2,
     "varietyVersion": 1,
     "missed": {},
-    "planSlots": [],
+    "planSlots": [
+      "lunch",
+      "dinner"
+    ],
     "settings": {
       "days": 7,
       "budget": 12000,
@@ -26,7 +29,36 @@
     },
     "prices": {},
     "pantry": {},
-    "plan": [],
+    "plan": [
+      {
+        "lunch": "r2004",
+        "dinner": "r1016"
+      },
+      {
+        "lunch": "r2004",
+        "dinner": "r1016"
+      },
+      {
+        "lunch": "r2005",
+        "dinner": "r1021"
+      },
+      {
+        "lunch": "r2005",
+        "dinner": "r1021"
+      },
+      {
+        "lunch": "r1020",
+        "dinner": "r2003"
+      },
+      {
+        "lunch": "r1014",
+        "dinner": "r2003"
+      },
+      {
+        "lunch": "r1014",
+        "dinner": "r1015"
+      }
+    ],
     "checked": {},
     "cooked": {},
     "favorites": [],
