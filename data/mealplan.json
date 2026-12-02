@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-02T22:28:19.070Z",
+  "updatedAt": "2026-12-02T22:28:25.214Z",
   "updatedBy": "Влад",
   "state": {
     "version": 1,
@@ -64,7 +64,9 @@
     ],
     "checked": {
       "0:oil": 1000,
-      "0:buckwheat": 500
+      "0:buckwheat": 500,
+      "0:spice": 30,
+      "0:lentil": 500
     },
     "cooked": {
       "0:lunch:r2005": true
