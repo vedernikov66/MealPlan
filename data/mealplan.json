@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-02T22:25:57.448Z",
+  "updatedAt": "2026-12-02T22:26:01.651Z",
   "updatedBy": "Влад",
   "state": {
     "version": 1,
@@ -70,7 +70,8 @@
       "0:thigh": 1000,
       "0:ginger": 20,
       "0:lemon": 80,
-      "0:onion": 210
+      "0:onion": 210,
+      "0:garlic": 12
     },
     "cooked": {
       "0:lunch:r2005": true
