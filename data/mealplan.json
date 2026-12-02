@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-02T22:06:09.469Z",
+  "updatedAt": "2026-12-02T22:06:28.841Z",
   "updatedBy": "Влад",
   "state": {
     "version": 1,
@@ -21,7 +21,8 @@
       "snack": false,
       "limit": true,
       "excluded": [
-        "mushroom"
+        "mushroom",
+        "asparagus"
       ],
       "maxTime": 60,
       "batch": true,
