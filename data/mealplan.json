@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-02T22:19:46.960Z",
+  "updatedAt": "2026-12-02T22:25:48.255Z",
   "updatedBy": "Влад",
   "state": {
     "version": 1,
@@ -62,7 +62,10 @@
         "dinner": "r2001"
       }
     ],
-    "checked": {},
+    "checked": {
+      "0:oil": 1000,
+      "0:salt": 500
+    },
     "cooked": {
       "0:lunch:r2005": true
     },
