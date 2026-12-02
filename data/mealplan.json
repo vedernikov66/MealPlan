@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-02T22:05:55.560Z",
+  "updatedAt": "2026-12-02T22:06:09.469Z",
   "updatedBy": "Влад",
   "state": {
     "version": 1,
@@ -20,7 +20,9 @@
       "dinner": true,
       "snack": false,
       "limit": true,
-      "excluded": [],
+      "excluded": [
+        "mushroom"
+      ],
       "maxTime": 60,
       "batch": true,
       "batchDays": 2,
