@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-02T22:26:05.746Z",
+  "updatedAt": "2026-12-02T22:26:42.773Z",
   "updatedBy": "Влад",
   "state": {
     "version": 1,
@@ -14,7 +14,7 @@
     ],
     "settings": {
       "days": 7,
-      "budget": 12000,
+      "budget": 5000,
       "breakfast": false,
       "lunch": true,
       "dinner": true,
