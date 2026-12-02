@@ -1,4 +1,36 @@
 {
   "schema": 1,
-  "state": null
+  "updatedAt": "2026-12-02T22:05:40.301Z",
+  "updatedBy": "Влад",
+  "state": {
+    "version": 1,
+    "catalog": 3,
+    "shoppingVersion": 2,
+    "varietyVersion": 1,
+    "missed": {},
+    "planSlots": [],
+    "settings": {
+      "days": 7,
+      "budget": 12000,
+      "breakfast": false,
+      "lunch": true,
+      "dinner": true,
+      "snack": false,
+      "limit": true,
+      "excluded": [],
+      "maxTime": 60,
+      "batch": true,
+      "batchDays": 2,
+      "batchLunch": true,
+      "batchDinner": true
+    },
+    "prices": {},
+    "pantry": {},
+    "plan": [],
+    "checked": {},
+    "cooked": {},
+    "favorites": [],
+    "start": "2026-12-02",
+    "store": "Ориентир"
+  }
 }
