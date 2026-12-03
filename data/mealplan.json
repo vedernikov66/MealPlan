@@ -1,13 +1,15 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-02T22:28:33.918Z",
+  "updatedAt": "2026-12-03T00:02:04.291Z",
   "updatedBy": "Влад",
   "state": {
     "version": 1,
     "catalog": 3,
     "shoppingVersion": 2,
     "varietyVersion": 1,
-    "missed": {},
+    "missed": {
+      "0:dinner:r1021": true
+    },
     "planSlots": [
       "lunch",
       "dinner"
@@ -39,7 +41,7 @@
       },
       {
         "lunch": "r2005",
-        "dinner": "r1021"
+        "dinner": "r1018"
       },
       {
         "lunch": "r1012",
