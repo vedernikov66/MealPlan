@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-07T12:19:33.509Z",
+  "updatedAt": "2026-12-07T12:19:38.250Z",
   "updatedBy": "Влад",
   "state": {
     "version": 1,
@@ -80,7 +80,7 @@
     },
     "cooked": {
       "0:lunch:r2005": true,
-      "5:lunch:r1014": true
+      "5:lunch:r1014": false
     },
     "favorites": [],
     "start": "2026-12-02",
